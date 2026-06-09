@@ -1,82 +1,46 @@
-# HTML
+# Campus Problem Reporting System
 
-A modern HTML project utilizing Tailwind CSS for building responsive web applications with minimal setup.
+## Overview
 
-## 🚀 Features
+Campus Problem Reporting System is a web-based application developed to simplify the process of reporting and managing campus-related issues. The system enables students, faculty, and staff to submit complaints and track their resolution status efficiently.
 
-- **HTML5** - Modern HTML structure with best practices
-- **Tailwind CSS** - Utility-first CSS framework for rapid UI development
-- **Custom Components** - Pre-built component classes for buttons and containers
-- **NPM Scripts** - Easy-to-use commands for development and building
-- **Responsive Design** - Mobile-first approach for all screen sizes
+## Problem Statement
 
-## 📋 Prerequisites
+Traditional complaint reporting methods such as verbal communication, emails, or suggestion boxes often lead to delays, poor tracking, and lack of transparency. Users are unable to monitor the progress of their complaints.
 
-- Node.js (v12.x or higher)
-- npm or yarn
+## Solution
 
-## 🛠️ Installation
+The system provides a centralized platform where users can report issues, upload supporting images, and track complaint status in real time. Administrators can manage complaints, assign tasks to responsible staff, and monitor resolution progress.
 
-1. Install dependencies:
-```bash
-npm install
-# or
-yarn install
-```
+## Key Features
 
-2. Start the development server:
-```bash
-npm run dev
-# or
-yarn dev
-```
+* User Registration and Login
+* Complaint Submission
+* Image Upload Support
+* Complaint Status Tracking
+* Admin Dashboard
+* Complaint Management System
 
-## 📁 Project Structure
+## Technologies Used
 
-```
-html_app/
-├── css/
-│   ├── tailwind.css   # Tailwind source file with custom utilities
-│   └── main.css       # Compiled CSS (generated)
-├── pages/             # HTML pages
-├── index.html         # Main entry point
-├── package.json       # Project dependencies and scripts
-└── tailwind.config.js # Tailwind CSS configuration
-```
+* Frontend: HTML, CSS, JavaScript
+* Backend: Node.js, Express.js
+* Database: MongoDB
 
-## 🎨 Styling
+## Benefits
 
-This project uses Tailwind CSS for styling. Custom utility classes include:
+* Faster issue resolution
+* Improved transparency
+* Better communication between users and administration
+* Reduced manual effort
 
+## Future Enhancements
 
-## 🧩 Customization
+* Mobile Application
+* AI-Based Issue Categorization
+* Chatbot Support
+* Analytics Dashboard
 
-To customize the Tailwind configuration, edit the `tailwind.config.js` file:
+## Author
 
-
-## 📦 Build for Production
-
-Build the CSS for production:
-
-```bash
-npm run build:css
-# or
-yarn build:css
-```
-
-## 📱 Responsive Design
-
-The app is built with responsive design using Tailwind CSS breakpoints:
-
-- `sm`: 640px and up
-- `md`: 768px and up
-- `lg`: 1024px and up
-- `xl`: 1280px and up
-- `2xl`: 1536px and up
-
-## 🙏 Acknowledgments
-
-- Built with [Rocket.new](https://rocket.new)
-- Powered by HTML and Tailwind CSS
-
-Built with ❤️ on Rocket.new
+Maitri Pandya
